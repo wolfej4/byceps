@@ -16,7 +16,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: byceps/announce/helpers.py:41
 #: byceps/services/shop/order/blueprints/admin/templates/admin/shop/order/_view_events.html:171
@@ -293,6 +293,8 @@ msgstr "Teilnehmer"
 #: byceps/services/shop/order/sold_products_service.py:142
 #: byceps/services/ticketing/blueprints/admin/forms.py:38
 #: byceps/services/ticketing/blueprints/site/forms.py:58
+#: byceps/services/ticketing/blueprints/site/templates/site/ticketing/view_printable_html.html:76
+#: byceps/services/ticketing/blueprints/site/templates/site/ticketing/view_printable_html.html:91
 #: byceps/services/user/blueprints/admin/forms.py:53
 #: byceps/services/user/blueprints/admin/templates/admin/user/_user_list.html:7
 #: byceps/services/user/creation/blueprints/site/forms.py:41
@@ -339,7 +341,7 @@ msgstr "alle Teilnehmer"
 #: byceps/services/ticketing/blueprints/admin/templates/admin/ticketing/_ticket_list.html:13
 #: byceps/services/ticketing/blueprints/admin/templates/admin/ticketing/view_ticket.html:127
 #: byceps/services/ticketing/blueprints/site/templates/site/ticketing/index_mine.html:163
-#: byceps/services/ticketing/blueprints/site/templates/site/ticketing/view_printable_html.html:99
+#: byceps/services/ticketing/blueprints/site/templates/site/ticketing/view_printable_html.html:103
 #: byceps/services/ticketing/checkin/blueprints/admin/templates/admin/ticketing/checkin/_ticket_list.html:23
 #: byceps/services/user/blueprints/admin/templates/admin/user/_view_tickets.html:13
 #: byceps/services/user_profile/blueprints/site/templates/site/user_profile/_current_party_attendance.html:7
@@ -1483,7 +1485,7 @@ msgstr "Kategorie bearbeiten"
 #: byceps/services/ticketing/blueprints/admin/templates/admin/ticketing/view_bundle.html:29
 #: byceps/services/ticketing/blueprints/admin/templates/admin/ticketing/view_ticket.html:74
 #: byceps/services/ticketing/blueprints/site/templates/site/ticketing/index_mine.html:81
-#: byceps/services/ticketing/blueprints/site/templates/site/ticketing/view_printable_html.html:96
+#: byceps/services/ticketing/blueprints/site/templates/site/ticketing/view_printable_html.html:100
 #: byceps/services/tourney/tourney/blueprints/admin/forms.py:29
 #: byceps/services/tourney/tourney/blueprints/admin/templates/admin/tourney/tourney/index.html:29
 #: byceps/services/tourney/tourney/blueprints/admin/templates/admin/tourney/tourney/view.html:31
@@ -2181,6 +2183,8 @@ msgstr "Marke erstellen"
 #: byceps/services/site/navigation/blueprints/admin/forms.py:41
 #: byceps/services/snippet/blueprints/admin/forms.py:37
 #: byceps/services/snippet/blueprints/admin/templates/admin/snippet/index_for_scope.html:29
+#: byceps/services/ticketing/blueprints/site/templates/site/ticketing/view_printable_html.html:80
+#: byceps/services/ticketing/blueprints/site/templates/site/ticketing/view_printable_html.html:95
 #: byceps/services/user/settings/blueprints/site/templates/site/user/settings/_details_personal.html:11
 #: byceps/services/user_group/blueprints/site/templates/site/user_group/index.html:26
 #: byceps/services/whereabouts/blueprints/admin/forms.py:22
@@ -2517,8 +2521,6 @@ msgstr "Benutzer"
 
 #: byceps/services/core/blueprints/admin/templates/layout/admin/_header_nav_party.html:13
 #: byceps/services/more/blueprints/admin/item_service.py:109
-#: byceps/services/whereabouts/blueprints/admin/templates/admin/whereabouts/index.html:8
-#: byceps/services/whereabouts/blueprints/admin/templates/layout/admin/whereabouts.html:6
 msgid "Orga Whereabouts"
 msgstr "Orga-Verbleib"
 
@@ -3035,6 +3037,8 @@ msgstr "Benutzeranmeldung"
 #: byceps/services/site/blueprints/admin/templates/admin/site/view.html:66
 #: byceps/services/site/blueprints/admin/templates/admin/site/view.html:73
 #: byceps/services/site/blueprints/admin/templates/admin/site/view.html:82
+#: byceps/services/ticketing/blueprints/site/templates/site/ticketing/view_printable_html.html:85
+#: byceps/services/ticketing/blueprints/site/templates/site/ticketing/view_printable_html.html:104
 msgid "not assigned"
 msgstr "nicht verknüpft"
 
@@ -3185,15 +3189,15 @@ msgstr ""
 
 #: byceps/services/external_accounts/discord/blueprints/site/views.py:43
 #: byceps/services/external_accounts/discord/blueprints/site/views.py:73
-msgid "Connecting to Discord is currently not possible."
+msgid "Connection to Discord currently unavailable."
 msgstr "Verbindung mit Discord derzeit nicht möglich."
 
 #: byceps/services/external_accounts/discord/blueprints/site/views.py:58
-msgid "Connecting to Discord account failed."
+msgid "Connection to Discord account failed."
 msgstr "Verbindung mit Discord-Account fehlgeschlagen."
 
 #: byceps/services/external_accounts/discord/blueprints/site/views.py:126
-msgid "Discord account has been connected."
+msgid "Discord account connected successfully."
 msgstr "Discord-Account erfolgreich verbunden."
 
 #: byceps/services/gallery/permissions.py:17
@@ -5322,7 +5326,7 @@ msgstr "Ticketpaket"
 #: byceps/services/ticketing/blueprints/admin/templates/admin/ticketing/_ticket_list.html:35
 #: byceps/services/ticketing/blueprints/admin/templates/admin/ticketing/index_bundle_for_party.html:29
 #: byceps/services/ticketing/blueprints/admin/templates/admin/ticketing/view_ticket.html:130
-#: byceps/services/ticketing/blueprints/site/templates/site/ticketing/view_printable_html.html:100
+#: byceps/services/ticketing/blueprints/site/templates/site/ticketing/view_printable_html.html:104
 #: byceps/services/ticketing/checkin/blueprints/admin/templates/admin/ticketing/checkin/_ticket_list.html:44
 msgid "unnamed"
 msgstr "unbenannt"
@@ -5615,7 +5619,7 @@ msgstr ""
 #: byceps/services/shop/order/blueprints/admin/views.py:466
 #: byceps/services/shop/orders/blueprints/site/views.py:255
 #: byceps/services/shop/orders/blueprints/site/views.py:379
-#: byceps/services/ticketing/checkin/blueprints/admin/views.py:170
+#: byceps/services/ticketing/checkin/blueprints/admin/views.py:173
 #: byceps/services/user/blueprints/admin/views.py:675
 #: byceps/services/user/settings/blueprints/site/views.py:236
 msgid "An unexpected error occurred."
@@ -6667,8 +6671,8 @@ msgid "Invalid IBAN"
 msgstr "Ungültige IBAN"
 
 #: byceps/services/shop/orders/blueprints/site/forms.py:62
-msgid "Donation (in euros)"
-msgstr "Spende (in Euro)"
+msgid "Donation (in EUR)"
+msgstr "Spende (in EUR)"
 
 #: byceps/services/shop/orders/blueprints/site/forms.py:79
 msgid "The donation amount must not exceed the order amount."
@@ -6774,13 +6778,13 @@ msgstr "Tickets zurückgeben"
 #: byceps/services/shop/orders/blueprints/site/templates/site/shop/orders/donate_everything_form.html:14
 msgid ""
 "You want to <strong>donate the full amount</strong> and not get anything "
-"refunded. We think that is totally awesome, thank you so much! ❤️"
+"refunded. Awesome, thank you so much! ❤️"
 msgstr ""
 "Du möchtest <strong>den vollen Betrag spenden</strong> und nichts "
-"erstattet bekommen. Das finden wir total super, vielen Dank dafür! ❤️"
+"erstattet bekommen. Großartig, vielen Dank dafür! ❤️"
 
 #: byceps/services/shop/orders/blueprints/site/templates/site/shop/orders/donate_everything_form.html:18
-msgid "Your order will then be canceled automatically."
+msgid "Your order will be automatically canceled afterwards."
 msgstr "Deine Bestellung wird im Anschluss automatisch storniert."
 
 #: byceps/services/shop/orders/blueprints/site/templates/site/shop/orders/donate_everything_form.html:24
@@ -6800,19 +6804,19 @@ msgstr "Du hast keine Bestellungen aufgegeben."
 
 #: byceps/services/shop/orders/blueprints/site/templates/site/shop/orders/request_cancellation_choices.html:13
 msgid ""
-"Here you can request to return your tickets. You have the option to "
-"donate part of the amount."
+"You can request a refund for your tickets. You also have the option to "
+"donate a part of the amount."
 msgstr ""
-"Du kannst hier die Rückgabe deiner Tickets anfragen. Dabei hast du die "
+"Du kannst die Rückgabe deiner Tickets beantragen. Dabei hast du die "
 "Möglichkeit, einen Teil des Betrages zu spenden."
 
 #: byceps/services/shop/orders/blueprints/site/templates/site/shop/orders/request_cancellation_choices.html:18
-msgid "Donate the entire order amount"
-msgstr "Den gesamten Bestellbetrag spenden"
+msgid "Donate the full amount"
+msgstr "Den gesamten Betrag spenden"
 
 #: byceps/services/shop/orders/blueprints/site/templates/site/shop/orders/request_cancellation_choices.html:19
-msgid "Donate part of the order amount"
-msgstr "Einen Teil des Bestellbetrags spenden"
+msgid "Donate part of the amount"
+msgstr "Einen Teil des Betrages spenden"
 
 #: byceps/services/shop/orders/blueprints/site/templates/site/shop/orders/request_cancellation_choices.html:20
 msgid "Donate nothing"
@@ -6820,42 +6824,37 @@ msgstr "Nichts spenden"
 
 #: byceps/services/shop/orders/blueprints/site/templates/site/shop/orders/request_full_refund_form.html:15
 msgid ""
-"You want to <strong>get the full amount refunded</strong> and donate "
-"nothing."
+"You want to <strong>get the full amount refunded</strong> and not donate "
+"anything."
 msgstr ""
 "Du möchtest <strong>den vollen Betrag erstattet bekommen</strong> und "
 "nichts spenden."
 
 #: byceps/services/shop/orders/blueprints/site/templates/site/shop/orders/request_full_refund_form.html:19
-msgid "To refund the amount to you, we need your bank details."
+#: byceps/services/shop/orders/blueprints/site/templates/site/shop/orders/request_partial_refund_form.html:21
+msgid "We need your bank details to refund the amount."
 msgstr ""
-"Damit wir dir den Betrag zurückerstatten können, benötigen wir deine "
-"Bankverbindung."
+"Wir benötigen deine Bankverbindung, damit wir dir den Betrag "
+"zurückerstatten können."
 
 #: byceps/services/shop/orders/blueprints/site/templates/site/shop/orders/request_full_refund_form.html:30
 #: byceps/services/shop/orders/blueprints/site/templates/site/shop/orders/request_partial_refund_form.html:32
-msgid "Please note that processing the refund may take some time."
+msgid "Please be aware that processing the refund may take some time."
 msgstr ""
 "Bitte beachte, dass die Abwicklung der Rückzahlung einige Zeit in "
 "Anspruch nehmen kann."
 
 #: byceps/services/shop/orders/blueprints/site/templates/site/shop/orders/request_partial_refund_form.html:15
 msgid ""
-"You want to <strong>donate part of the amount</strong> and get the rest "
-"refunded."
+"You want to <strong>donate a partial amount</strong> and get the "
+"remainder refunded. Nice, thanks!"
 msgstr ""
 "Du möchtest <strong>einen Teil des Betrages spenden</strong> und den Rest"
-" erstattet bekommen."
+" erstattet bekommen. Cool, danke!"
 
 #: byceps/services/shop/orders/blueprints/site/templates/site/shop/orders/request_partial_refund_form.html:19
-msgid "Whole euros only"
+msgid "Whole Euros only"
 msgstr "Nur volle Euro"
-
-#: byceps/services/shop/orders/blueprints/site/templates/site/shop/orders/request_partial_refund_form.html:21
-msgid "To refund the remaining amount to you, we need your bank details."
-msgstr ""
-"Damit wir dir den Restbetrag zurückerstatten können, benötigen wir deine "
-"Bankverbindung."
 
 #: byceps/services/shop/orders/blueprints/site/templates/site/shop/orders/view.html:6
 #: byceps/services/ticketing/blueprints/admin/templates/admin/ticketing/view_bundle.html:41
@@ -6931,6 +6930,7 @@ msgstr "physikalisch"
 #: byceps/services/shop/product/models.py:50
 #: byceps/services/ticketing/blueprints/admin/templates/admin/ticketing/appoint_user_form.html:6
 #: byceps/services/ticketing/blueprints/admin/templates/admin/ticketing/view_ticket.html:8
+#: byceps/services/ticketing/blueprints/site/templates/site/ticketing/view_printable_html.html:66
 msgid "Ticket"
 msgstr "Ticket"
 
@@ -7315,7 +7315,7 @@ msgstr "Erzeugen"
 
 #: byceps/services/shop/sold_products/blueprints/admin/templates/admin/shop/sold_products/view.html:25
 #: byceps/services/ticketing/blueprints/site/templates/site/ticketing/index_mine.html:93
-#: byceps/services/ticketing/blueprints/site/templates/site/ticketing/view_printable_html.html:84
+#: byceps/services/ticketing/blueprints/site/templates/site/ticketing/view_printable_html.html:88
 #: byceps/services/user/blueprints/admin/templates/admin/user/_view_tickets.html:43
 msgid "Buyer"
 msgstr "Käufer/in"
@@ -8395,12 +8395,6 @@ msgstr "gemietet"
 msgid "user-provided"
 msgstr "selbst mitgebracht"
 
-#: byceps/services/ticketing/blueprints/site/templates/site/ticketing/view_printable_html.html:76
-#: byceps/services/ticketing/blueprints/site/templates/site/ticketing/view_printable_html.html:80
-#: byceps/services/ticketing/blueprints/site/templates/site/ticketing/view_printable_html.html:100
-msgid "unassigned"
-msgstr "nicht zugewiesen"
-
 #: byceps/services/ticketing/category/blueprints/admin/templates/admin/ticketing/category/create_form.html:6
 msgid "Create ticket category"
 msgstr "Ticket-Kategorie erstellen"
@@ -8424,7 +8418,7 @@ msgstr "Für diese Party sind keine Ticket-Kategorien vorhanden."
 msgid "Edit ticket category"
 msgstr "Ticket-Kategorie bearbeiten"
 
-#: byceps/services/ticketing/checkin/blueprints/admin/views.py:158
+#: byceps/services/ticketing/checkin/blueprints/admin/views.py:161
 msgid ""
 "The user account assigned to this ticket has been deleted. Check-in "
 "denied."
@@ -8432,7 +8426,7 @@ msgstr ""
 "Das dem Ticket zugewiesene Benutzerkonto ist gelöscht worden. Der Check-"
 "In ist nicht erlaubt."
 
-#: byceps/services/ticketing/checkin/blueprints/admin/views.py:165
+#: byceps/services/ticketing/checkin/blueprints/admin/views.py:168
 msgid ""
 "The user account assigned to this ticket has been suspended. Check-in "
 "denied."
@@ -8440,7 +8434,7 @@ msgstr ""
 "Das dem Ticket zugewiesene Benutzerkonto ist gesperrt. Der Check-In ist "
 "nicht erlaubt."
 
-#: byceps/services/ticketing/checkin/blueprints/admin/views.py:179
+#: byceps/services/ticketing/checkin/blueprints/admin/views.py:182
 #, python-format
 msgid ""
 "User <em>%(screen_name)s</em> has been checked in with ticket <a "
@@ -8449,7 +8443,7 @@ msgstr ""
 "Benutzer <em>%(screen_name)s</em> wurde mit Ticket <a "
 "href=\"%(ticket_url)s\">%(ticket_code)s</a> eingecheckt."
 
-#: byceps/services/ticketing/checkin/blueprints/admin/views.py:191
+#: byceps/services/ticketing/checkin/blueprints/admin/views.py:194
 #, python-format
 msgid ""
 "Ticket <a href=\"%(ticket_url)s\">%(ticket_code)s</a> does not occupy a "
@@ -8458,7 +8452,7 @@ msgstr ""
 "Ticket <a href=\"%(ticket_url)s\">%(ticket_code)s</a> belegt noch keinen "
 "Sitzplatz."
 
-#: byceps/services/ticketing/checkin/blueprints/admin/views.py:211
+#: byceps/services/ticketing/checkin/blueprints/admin/views.py:214
 msgid "Check-in has been reverted."
 msgstr "Der Check-In wurde rückgängig gemacht."
 
@@ -9734,7 +9728,7 @@ msgstr "Vom Newsletter abmelden?"
 
 #: byceps/services/user/settings/blueprints/site/templates/site/user/settings/view.html:32
 msgid "Disconnect Discord account?"
-msgstr "Verbindung mit Discord-Account entfernen?"
+msgstr "Verbindung mit Discord-Account trennen?"
 
 #: byceps/services/user_badge/announcing.py:31
 #, python-format
@@ -10226,6 +10220,11 @@ msgstr "Client"
 msgid "Delete client?"
 msgstr "Client löschen?"
 
+#: byceps/services/whereabouts/blueprints/admin/templates/admin/whereabouts/index.html:8
+#: byceps/services/whereabouts/blueprints/admin/templates/layout/admin/whereabouts.html:6
+msgid "Orga whereabouts"
+msgstr "Orga-Verbleibe"
+
 #: byceps/services/whereabouts/blueprints/admin/templates/admin/whereabouts/index.html:36
 msgid "Manage"
 msgstr "Verwalten"
@@ -10249,7 +10248,7 @@ msgstr "Sound hinzufügen"
 
 #: byceps/services/whereabouts/blueprints/admin/templates/admin/whereabouts/whereabouts_create_form.html:6
 msgid "Add whereabouts"
-msgstr "Orga-Verbleib hinzufügen"
+msgstr "Verbleib hinzufügen"
 
 #: byceps/services/whereabouts/blueprints/admin/templates/admin/whereabouts/whereabouts_create_form.html:9
 #: byceps/services/whereabouts/blueprints/admin/templates/admin/whereabouts/whereabouts_index.html:10
@@ -10258,7 +10257,7 @@ msgstr "Zurück"
 
 #: byceps/services/whereabouts/blueprints/admin/templates/admin/whereabouts/whereabouts_index.html:7
 msgid "Whereabouts"
-msgstr "Orga-Verbleibe"
+msgstr "Verbleibe"
 
 #: byceps/util/views.py:74
 msgid "Please log in."
@@ -10291,4 +10290,3 @@ msgstr "Tickets bestellen"
 #: sites/cozylan/template_overrides/layout/_sidebar_right.html:44
 msgid "Sponsors"
 msgstr "Sponsoren"
-

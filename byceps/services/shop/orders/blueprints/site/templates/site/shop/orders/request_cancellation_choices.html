@@ -10,13 +10,13 @@
 
   <div class="main-body-box">
 
-    <div class="block">{{ _('Here you can request to return your tickets. You have the option to donate part of the amount.') }}</div>
+    <div class="block">{{ _('You can request a refund for your tickets. You also have the option to donate a part of the amount.') }}</div>
 
 {% include 'site/shop/orders/_products.html' %}
 
     <div style="display: flex; flex-direction: column; gap: 0.5rem; margin: 1rem auto; width: max-content;">
-      <div><a class="button" href="{{ url_for('.donate_everything_form', order_id=order.id) }}"><span>{{ _('Donate the entire order amount') }}</span> {{ render_icon('chevron-right') }}</a></div>
-      <div><a class="button" href="{{ url_for('.request_partial_refund', order_id=order.id) }}"><span>{{ _('Donate part of the order amount') }}</span> {{ render_icon('chevron-right') }}</a></div>
+      <div><a class="button" href="{{ url_for('.donate_everything_form', order_id=order.id) }}"><span>{{ _('Donate the full amount') }}</span> {{ render_icon('chevron-right') }}</a></div>
+      <div><a class="button" href="{{ url_for('.request_partial_refund', order_id=order.id) }}"><span>{{ _('Donate part of the amount') }}</span> {{ render_icon('chevron-right') }}</a></div>
       <div><a class="button" href="{{ url_for('.request_full_refund', order_id=order.id) }}"><span>{{ _('Donate nothing') }}</span> {{ render_icon('chevron-right') }}</a></div>
     </div>
 
