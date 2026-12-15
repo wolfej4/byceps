@@ -59,7 +59,7 @@ class RequestFullRefundForm(_RequestRefundFormBase):
 
 class RequestPartialRefundForm(_RequestRefundFormBase):
     amount_donation = IntegerField(
-        lazy_gettext('Donation (in euros)'),
+        lazy_gettext('Donation (in EUR)'),
         validators=[InputRequired(), NumberRange(min=0)],
     )
 

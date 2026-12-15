@@ -6,7 +6,9 @@ byceps.services.site.dbmodels
 :License: Revised BSD (see `LICENSE` file for details)
 """
 
-from sqlalchemy.orm import Mapped, mapped_column, relationship
+from sqlalchemy.orm import backref, Mapped, mapped_column, relationship
+from sqlalchemy.schema import Column, ForeignKey, Table
+from sqlalchemy.types import UnicodeText
 
 from byceps.database import db
 from byceps.services.board.models import BoardID
@@ -19,15 +21,14 @@ from byceps.services.site.models import SiteID
 from byceps.util.instances import ReprBuilder
 
 
-site_news_channels = db.Table(
+site_news_channels = Table(
     'site_news_channels',
-    db.Column(
-        'site_id', db.UnicodeText, db.ForeignKey('sites.id'), primary_key=True
-    ),
-    db.Column(
+    db.metadata,
+    Column('site_id', UnicodeText, ForeignKey('sites.id'), primary_key=True),
+    Column(
         'news_channel_id',
-        db.UnicodeText,
-        db.ForeignKey('news_channels.id'),
+        UnicodeText,
+        ForeignKey('news_channels.id'),
         primary_key=True,
     ),
 )
@@ -38,25 +39,25 @@ class DbSite(db.Model):
 
     __tablename__ = 'sites'
 
-    id: Mapped[SiteID] = mapped_column(db.UnicodeText, primary_key=True)
-    title: Mapped[str] = mapped_column(db.UnicodeText, unique=True)
-    server_name: Mapped[str] = mapped_column(db.UnicodeText, unique=True)
+    id: Mapped[SiteID] = mapped_column(UnicodeText, primary_key=True)
+    title: Mapped[str] = mapped_column(UnicodeText, unique=True)
+    server_name: Mapped[str] = mapped_column(UnicodeText, unique=True)
     brand_id: Mapped[BrandID] = mapped_column(
-        db.UnicodeText, db.ForeignKey('brands.id'), index=True
+        UnicodeText, ForeignKey('brands.id'), index=True
     )
     brand: Mapped[DbBrand] = relationship(backref='sites')
     party_id: Mapped[PartyID | None] = mapped_column(
-        db.UnicodeText, db.ForeignKey('parties.id'), index=True
+        UnicodeText, ForeignKey('parties.id'), index=True
     )
     enabled: Mapped[bool]
     user_account_creation_enabled: Mapped[bool]
     login_enabled: Mapped[bool]
     board_id: Mapped[BoardID | None] = mapped_column(
-        db.UnicodeText, db.ForeignKey('boards.id'), index=True
+        UnicodeText, ForeignKey('boards.id'), index=True
     )
     storefront_id: Mapped[StorefrontID | None] = mapped_column(
-        db.UnicodeText,
-        db.ForeignKey('shop_storefronts.id'),
+        UnicodeText,
+        ForeignKey('shop_storefronts.id'),
         index=True,
     )
     is_intranet: Mapped[bool]
@@ -66,7 +67,7 @@ class DbSite(db.Model):
     news_channels: Mapped[list[DbNewsChannel]] = relationship(
         secondary=site_news_channels,
         lazy='subquery',
-        backref=db.backref('news_channels', lazy=True),
+        backref=backref('news_channels', lazy=True),
     )
 
     def __init__(
@@ -110,10 +111,10 @@ class DbSiteSetting(db.Model):
     __tablename__ = 'site_settings'
 
     site_id: Mapped[SiteID] = mapped_column(
-        db.UnicodeText, db.ForeignKey('sites.id'), primary_key=True, index=True
+        UnicodeText, ForeignKey('sites.id'), primary_key=True, index=True
     )
-    name: Mapped[str] = mapped_column(db.UnicodeText, primary_key=True)
-    value: Mapped[str] = mapped_column(db.UnicodeText)
+    name: Mapped[str] = mapped_column(UnicodeText, primary_key=True)
+    value: Mapped[str] = mapped_column(UnicodeText)
 
     def __init__(self, site_id: SiteID, name: str, value: str) -> None:
         self.site_id = site_id

@@ -11,11 +11,11 @@
 
   <div class="main-body-box">
 
-    <div class="block">{{ _('You want to <strong>donate the full amount</strong> and not get anything refunded. We think that is totally awesome, thank you so much! ❤️') }}</div>
+    <div class="block">{{ _('You want to <strong>donate the full amount</strong> and not get anything refunded. Awesome, thank you so much! ❤️') }}</div>
 
 {% include 'site/shop/orders/_products.html' %}
 
-    <div class="block">{{ _('Your order will then be canceled automatically.') }}</div>
+    <div class="block">{{ _('Your order will be automatically canceled afterwards.') }}</div>
 
     <form action="{{ url_for('.donate_everything', order_id=order.id) }}" method="post">
 
